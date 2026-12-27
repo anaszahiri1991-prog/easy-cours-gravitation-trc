@@ -1,0 +1,6 @@
+{
+  "name": "SimuGravitation TRC - Gravitation Universelle",
+  "description": "Simulation interactive de gravitation universelle niveau Tronc Commun (TRC) avec deux satellites et démonstration de l'égalité force gravitationnelle et poids.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
